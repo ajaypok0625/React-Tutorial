@@ -1,0 +1,31 @@
+.button-main-container {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+
+.increment-button {
+    background-color: #0b23d1;
+    color: white;
+}
+
+.decrement-button {
+    background-color: #0b23d1;
+    color: white;
+}
+
+.reset-button {
+    background-color: #0b23d1;
+    color: white;
+}
+
+.show-count {
+    background-color: red;
+    padding: 20px;
+    min-height: 100px;
+    margin-bottom: 50px;
+    color: white;
+    font-size: 30px;
+}
